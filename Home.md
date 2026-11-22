@@ -1,5 +1,9 @@
 # Spot Micro Twins · Wiki
 
+<p align="center">
+  <img src="https://github.com/jorgefajardom-coder/Spot-micro-twins/raw/main/docs/assets/spot_brain.gif" alt="El Spot explorando la cueva con el cerebro de la mosca" width="720">
+</p>
+
 **Español** · El cerebro del Spot Micro: el conectoma completo de una mosca de la
 fruta (138.639 neuronas) pilotando el robot en la cueva.
 → **[Entrar a la wiki en español](Cerebro)**
@@ -8,10 +12,3 @@ fruta (138.639 neuronas) pilotando el robot en la cueva.
 neurons) driving the robot through the cave.
 → **[Open the wiki in English](Brain)**
 
----
-
-> Estas páginas se generan desde [`docs/wiki/`](https://github.com/jorgefajardom-coder/Spot-micro-twins/tree/main/docs/wiki)
-> del repositorio. Para corregir algo, edita ahí; los cambios hechos aquí se pierden.
->
-> These pages are generated from `docs/wiki/` in the repository. Edit there;
-> changes made here are overwritten.
