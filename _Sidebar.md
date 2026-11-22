@@ -1,19 +1,3 @@
-**[Cerebro (español)](Cerebro)**
-
-- [1 · El conectoma](Cerebro-01-conectoma)
-- [2 · El modelo LIF](Cerebro-02-modelo-lif)
-- [3 · El simulador en CPU (`lif.py`)](Cerebro-03-simulador-cpu)
-- [4 · El simulador en GPU (`lif_gpu.py`)](Cerebro-04-simulador-gpu)
-- [5 · Cómo reducimos el tiempo](Cerebro-05-reduccion-del-tiempo)
-- [6 · Validación contra el modelo original](Cerebro-06-validacion)
-- [7 · El piloto: del sentido al músculo](Cerebro-07-piloto)
-- [8 · Ver el cerebro en vivo](Cerebro-08-visualizacion)
-- [9 · Herramientas, pruebas y glosario](Cerebro-09-herramientas-y-glosario)
-- [10 · Del simulador al robot real](Cerebro-10-del-simulador-al-robot-real)
-- [11 · Tutorial: añadir una conducta nueva](Cerebro-11-anadir-una-conducta)
-- [12 · Solución de problemas](Cerebro-12-solucion-de-problemas)
-- [13 · Limitaciones y trabajo futuro](Cerebro-13-limitaciones-y-trabajo-futuro)
-
 **[Brain (English)](Brain)**
 
 - [1 · The connectome](Brain-01-connectome)
@@ -30,5 +14,21 @@
 - [12 · Troubleshooting](Brain-12-troubleshooting)
 - [13 · Limitations and future work](Brain-13-limitations-and-future-work)
 
+**[Cerebro (español)](Cerebro)**
+
+- [1 · El conectoma](Cerebro-01-conectoma)
+- [2 · El modelo LIF](Cerebro-02-modelo-lif)
+- [3 · El simulador en CPU (`lif.py`)](Cerebro-03-simulador-cpu)
+- [4 · El simulador en GPU (`lif_gpu.py`)](Cerebro-04-simulador-gpu)
+- [5 · Cómo reducimos el tiempo](Cerebro-05-reduccion-del-tiempo)
+- [6 · Validación contra el modelo original](Cerebro-06-validacion)
+- [7 · El piloto: del sentido al músculo](Cerebro-07-piloto)
+- [8 · Ver el cerebro en vivo](Cerebro-08-visualizacion)
+- [9 · Herramientas, pruebas y glosario](Cerebro-09-herramientas-y-glosario)
+- [10 · Del simulador al robot real](Cerebro-10-del-simulador-al-robot-real)
+- [11 · Tutorial: añadir una conducta nueva](Cerebro-11-anadir-una-conducta)
+- [12 · Solución de problemas](Cerebro-12-solucion-de-problemas)
+- [13 · Limitaciones y trabajo futuro](Cerebro-13-limitaciones-y-trabajo-futuro)
+
 ---
-[Repositorio](https://github.com/jorgefajardom-coder/Spot-micro-twins)
+[Repository](https://github.com/jorgefajardom-coder/Spot-micro-twins)
